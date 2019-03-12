@@ -1,4 +1,4 @@
-Dee的lua随笔
+1. Dee的lua随笔
 
 ## 关于遍历
 **for>pairs>ipairs**
